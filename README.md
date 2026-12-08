@@ -96,12 +96,9 @@ Python 🕓 0 secs ████████████████████�
 <!-- netease-music-box start -->
 #### <a href="https://gist.github.com/0de3f9fc7f3078a800f738e25eccea54" target="_blank">🎵 Weekly Listen Music Rank</a>
 ```text
-🥇 We Found Love -...			5次    
-🥈 Love You Like a...			5次    
-🥉 I Need a Doctor...			5次    
-🏅 A Thousand Year...			5次    
-🏅 一天一天（钢琴版） - 天逸			5次    
+🥇 我听见了，你的痛苦成立 - 供...			3次    
+🥈 彩虹下面 - 赵雷			1次    
 ```
-<!-- Powered by https://github.com/Flames1217/netease-music-box-go . -->
+<!-- Powered by https://github.com/Viper373/netease-music-box-go . -->
 <!-- netease-music-box end -->
 </table>
