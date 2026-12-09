@@ -96,8 +96,7 @@ Python 🕓 0 secs ████████████████████�
 <!-- netease-music-box start -->
 #### <a href="https://gist.github.com/0de3f9fc7f3078a800f738e25eccea54" target="_blank">🎵 Weekly Listen Music Rank</a>
 ```text
-🥇 我听见了，你的痛苦成立 - 供...			3次    
-🥈 彩虹下面 - 赵雷			1次    
+🥇 最好的我 - 房祖名/龚芝怡			1次    
 ```
 <!-- Powered by https://github.com/Viper373/netease-music-box-go . -->
 <!-- netease-music-box end -->
