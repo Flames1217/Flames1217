@@ -96,10 +96,11 @@ Python 🕓 0 secs ████████████████████�
 <!-- netease-music-box start -->
 #### <a href="https://gist.github.com/0de3f9fc7f3078a800f738e25eccea54" target="_blank">🎵 Weekly Listen Music Rank</a>
 ```text
-Oh my God!
-~~~~~~
-我最近一周竟然没有听歌～
-~~~~~~
+🥇 The Middle - Th...			1次    
+🥈 Invitation To R...			1次    
+🥉 Left Alone - MI...			1次    
+🏅 牵丝戏 - 无人区/吉泽树			1次    
+🏅 八千里路明月照 - 泽国同学			1次    
 ```
 <!-- Powered by https://github.com/Viper373/netease-music-box-go . -->
 <!-- netease-music-box end -->
