@@ -96,11 +96,10 @@ Python 🕓 0 secs ████████████████████�
 <!-- netease-music-box start -->
 #### <a href="https://gist.github.com/0de3f9fc7f3078a800f738e25eccea54" target="_blank">🎵 Weekly Listen Music Rank</a>
 ```text
-🥇 因为你还喜欢 - 知晏			1次    
-🥈 缺月(斗破苍穹小医仙进行曲) ...			1次    
-🥉 Interlinked - L...			1次    
-🏅 归零 - 魔鬼花园（李安健）			1次    
-🏅 西厢寻他 - 伯爵Johnny...			1次    
+Oh my God!
+~~~~~~
+我最近一周竟然没有听歌～
+~~~~~~
 ```
 <!-- Powered by https://github.com/Viper373/netease-music-box-go . -->
 <!-- netease-music-box end -->
